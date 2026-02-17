@@ -1,6 +1,27 @@
-.venv
-venv
-env
+# Виртуальные окружения
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Расширения
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Секреты
 .env
-node_modules
+.env.local
+.env.*.local
 SETTINGS.md
+node_modules/
