@@ -25,3 +25,4 @@ pip-delete-this-directory.txt
 .env.*.local
 SETTINGS.md
 node_modules/
+промпт
