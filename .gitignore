@@ -29,3 +29,7 @@ node_modules/
 
 
 промпт
+-e 
+# AI platform artifacts
+Caddyfile
+worklog.md
